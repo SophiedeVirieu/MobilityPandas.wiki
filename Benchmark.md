@@ -1,1 +1,1 @@
-Welcome to the MobilityPandas wiki!
+See [benchmark MobilityPandas vs MovingPandas](https://github.com/SophiedeVirieu/MobilityPandas/blob/update/mpandas-0.12/benchmark/MobilityPandas_vs_MovingPandas.md)
